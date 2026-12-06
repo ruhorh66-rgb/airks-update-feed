@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "3.0.0",
-  "published_at": "2026-09-21T02:04:11.9483769Z",
-  "installer_url": "https://github.com/ruhorh66-rgb/airks-update-feed/releases/download/v3.0.0/AIRKS-Setup-v3.0.0.exe",
-  "installer_sha256": "31fcf58577cf422673203ffcfc1d93208e0ce93f885a379b37848ac8e9fd15fc",
-  "installer_size": 20599296,
-  "installer_signature": "bMIIW1gu+GZ1K5br8MdLUMtEK/IRgn0n23hGBPazT4oTJkSvmo2+qJ5OQUDRFlW2XVd3k7Fn+X+X9CVbyQFAAA==",
-  "manifest_signature_v2": "kl3ZaYMmIumGEvXPEoneTJGw9GZ3bXuBuea74HBn1kkSTGQoj3mZgwteYZ/1Xa9dDb+Hb+TWZ/xfD0Cr+EG5AQ==",
+  "version": "4.1.0",
+  "published_at": "2026-12-06T05:03:21.2432022Z",
+  "installer_url": "https://github.com/ruhorh66-rgb/airks-update-feed/releases/download/v4.1.0/AIRKS-Setup-v4.1.0.exe",
+  "installer_sha256": "c2c8853a88ef3b0181990d47ffee41343cedfc6d283617bb4d26f78a6e1d76ac",
+  "installer_size": 8292864,
+  "installer_signature": "mAA7yxRzy85HlvkJfqST+rQdFv/Uu1nb+JZZcWQ22qgcWCF+lG6CgMJooW2Fjsrn9cd84bOE6h5j5sSNqX1ICw==",
+  "manifest_signature_v2": "Aa4EtSoSJd8hDUgwMTAgnd8VdzJ6lsS9v7U89NXgPxHBOntfY11XBIcTjHYYMAiNn9Asie1vjBNg4nJOx1cCAw==",
   "signing_key_id": "airks-update-2026-01",
-  "release_notes_url": "https://github.com/ruhorh66-rgb/airks-update-feed/releases/tag/v3.0.0"
+  "release_notes_url": "https://github.com/ruhorh66-rgb/airks-update-feed/releases/tag/v4.1.0"
 }
